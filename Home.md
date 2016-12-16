@@ -1,1 +1,7 @@
-Welcome to the how-to-choose-obd2-sccanner wiki!
+Selecting the Best Obd2 Reader That Suit for The Cars?
+
+Only some obd2 scanner provide the same uses and performance. Jointly other product types, every OBD2 scanner has an unique selling point and has its own group of benefits and cons. That is why; you must be very careful and picky for choosing the most suitable car scanner for your vehicle type. You should also compare the products keeping in brain the actual purpose you want to cope with, cost and match ups, and many more factors you must have to consider. You must also know that are you in the need of a simple or a high-end device?
+
+A basic OBD2 scanning device is a low-cost that can see and get rid of the error codes. If perhaps you are not a professional user and you just want to share your mechanic the possible complex glitches and other issues that might arise, the essential units are well suited for the position. However, if you are a professional and also you want to offer your customers with complete car analysis solutions, you have to choose the high-end readers. A higher-end OBD 2 scanning tool might cost a bit more. Nevertheless, it will certainly offer more functions and features that are useful for diagnosing and correcting various kinds of vehicle errors.
+
+I send to review to choose [Best obd2 scanner](http://www.bestscantool.net) | [Best wood router](http://www.bestwoodrouters.net) | [best cordless drill](http://www.bestcordlessdrills.net) | [Best In-Dash Navigation](http://smarttoolscenter.com/in-dash-navigation-reviews/) | [Best Car Subwoofer](http://smarttoolscenter.com/best-car-subwoofer/)
